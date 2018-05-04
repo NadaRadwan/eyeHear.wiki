@@ -1,5 +1,5 @@
-pip3 install -U pybase64
-pip3 install -U opencv-python
-pip3 install -U pygame
-pip3 install -U gTTs
-pip3 install Flask
+1. pip3 install -U pybase64
+2. pip3 install -U opencv-python
+3. pip3 install -U pygame
+4. pip3 install -U gTTs
+5. pip3 install Flask
